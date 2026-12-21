@@ -1,51 +1,41 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
-  <img src="./assets/hero-light.svg" alt="Saboor Shawkat, Security Researcher and founder of School of Sec" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img src="./assets/hero-light.svg" alt="Saboor Shawkat, Security Researcher" width="100%"></picture>
 
-[**Portfolio**](https://saboor-shawkat.vercel.app/) · [**School of Sec**](https://schoolofsec.com) · [**Email**](mailto:saboorshawkat.sec@gmail.com) · [**Instagram**](https://instagram.com/saboorshawkat/)
+<p align="center">
+<a href="https://saboor-shawkat.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg"><img src="./assets/btn-portfolio-light.svg" alt="portfolio" width="24%"></picture></a>
+<a href="https://schoolofsec.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-school-dark.svg"><img src="./assets/btn-school-light.svg" alt="school" width="24%"></picture></a>
+<a href="mailto:saboorshawkat.sec@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg"><img src="./assets/btn-email-light.svg" alt="email" width="24%"></picture></a>
+<a href="https://instagram.com/saboorshawkat/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-instagram-dark.svg"><img src="./assets/btn-instagram-light.svg" alt="instagram" width="24%"></picture></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
-  <img src="./assets/stats-light.svg" alt="3+ years in the field, 20+ guides shipped, 12 tools mastered" width="100%">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg"><img src="./assets/metrics-light.svg" alt="3+ years, 20+ guides, 12 tools, root access level" width="100%"></picture>
 
-</div>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-dark.svg"><img src="./assets/workflow-light.svg" alt="Recon, enumerate, exploit, document" width="100%"></picture>
 
-## About me
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg"><img src="./assets/stack-light.svg" alt="C, JavaScript, Python, HTML, CSS, Metasploit, Nmap, Termux, Ubuntu, Kali, WordPress, SEO, AdSense" width="100%"></picture>
 
-I’m a Computer Science student who started learning security on a phone with **Termux**. Now I build security tools, solve CTF challenges and turn my pentesting lab notes into hands-on guides for **School of Sec**.
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects-dark.svg"><img src="./assets/projects-light.svg" alt="Featured projects" width="100%"></picture>
 
-## Tech stack
+<p align="center">
+<a href="https://schoolofsec.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sos-dark.svg"><img src="./assets/sos-light.svg" alt="School of Sec" width="49%"></picture></a>
+<a href="https://github.com/saboorshawkat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ctf-dark.svg"><img src="./assets/ctf-light.svg" alt="CTF Write-ups" width="49%"></picture></a>
+<a href="https://github.com/saboorshawkat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/recon-dark.svg"><img src="./assets/recon-light.svg" alt="Recon Automation Scripts" width="49%"></picture></a>
+<a href="https://github.com/saboorshawkat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/kali-dark.svg"><img src="./assets/kali-light.svg" alt="Kali Linux Field Notes" width="49%"></picture></a>
+<a href="https://valleydesk.in"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/valley-dark.svg"><img src="./assets/valley-light.svg" alt="Valley Desk" width="49%"></picture></a>
+<a href="https://pi-library.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pi-dark.svg"><img src="./assets/pi-light.svg" alt="Pi Library" width="49%"></picture></a>
+</p>
 
-| Area | Tools |
-|---|---|
-| Languages | C · JavaScript · Python · HTML · CSS |
-| Security and Linux | Metasploit · Nmap · Termux · Ubuntu · Kali Linux |
-| Web and SEO | WordPress · SEO · AdSense |
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg"><img src="./assets/journey-light.svg" alt="Computer Science 2023-2027, Offensive Security, founder of School of Sec" width="100%"></picture>
 
-## Featured projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/connect-dark.svg"><img src="./assets/connect-light.svg" alt="Contact" width="100%"></picture>
 
-| Project | What it is |
-|---|---|
-| [School of Sec](https://schoolofsec.com) | Mobile-first notebook of Termux guides and beginner-safe walkthroughs |
-| [CTF Write-ups](https://github.com/saboorshawkat) | TryHackMe and Hack The Box solves with full methodology |
-| Recon Automation Scripts | Bash and Python scripts that chain enumeration tools for lab targets |
-| Kali Linux Field Notes | Deeper red-team write-ups beyond the Termux basics |
-| [Valley Desk](https://valleydesk.in) | Exam, results and recruitment updates for J&K students and job seekers |
-| [Pi Library](https://pi-library.vercel.app) | Pre-owned bookstore with a 3D book viewer and WhatsApp checkout |
+<p align="center">
+<a href="mailto:saboorshawkat.sec@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/c-email-dark.svg"><img src="./assets/c-email-light.svg" alt="Email" width="32%"></picture></a>
+<a href="https://github.com/saboorshawkat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/c-github-dark.svg"><img src="./assets/c-github-light.svg" alt="GitHub" width="32%"></picture></a>
+<a href="https://instagram.com/saboorshawkat/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/c-insta-dark.svg"><img src="./assets/c-insta-light.svg" alt="Instagram" width="32%"></picture></a>
+</p>
 
-## Education
-
-- **Bachelor’s degree in Computer Science** (2023–2027, in progress)
-- **Offensive Security** on TryHackMe and Hack The Box Academy (2023–present)
-
----
-
-<div align="center">
-
-**Open to internships** · [saboorshawkat.sec@gmail.com](mailto:saboorshawkat.sec@gmail.com)
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img src="./assets/footer-light.svg" alt="Saboor Shawkat" width="100%"></picture>
 
 </div>
